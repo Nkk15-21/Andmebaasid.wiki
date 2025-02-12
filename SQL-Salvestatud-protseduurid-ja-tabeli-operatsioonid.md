@@ -4,7 +4,7 @@
 
 1. [Andmebaasi ja tabeli loomine](https://github.com/Nkk15-21/Andmebaasid/wiki/Andmebaasi-ja-tabeli-loomine)
 2. [Andmete sisestamine](https://github.com/Nkk15-21/Andmebaasid/wiki/SQL-Salvestatud-protseduurid-ja-tabeli-operatsioonid/Andmete-sisestamine)
-3. [Salvestatud protseduurid](https://github.com/Nkk15-21/Andmebaasid/wiki/SQL-Salvestatud-protseduurid-ja-tabeli-operatsioonid/Salvestatud-protseduurid)
+3. [Salvestatud protseduurid](https://github.com/Nkk15-21/Andmebaasid/wiki/Salvestatud-protseduurid)
  > * [_Uudiste lisamine_]
  > * [_Uudiste kustutamine_]
  > * [_Uudiste uuendamine_]
