@@ -10,3 +10,4 @@
  > * [_Uudiste uuendamine_]
  > * [_Uudiste otsimine_]
 4. [XAMPP näide](https://github.com/Nkk15-21/Andmebaasid/wiki/SQL-Salvestatud-protseduurid-ja-tabeli-operatsioonid/XAMPP-näide)
+5. [Select_Funk](https://github.com/Nkk15-21/Andmebaasid/wiki/Select_Funk)
