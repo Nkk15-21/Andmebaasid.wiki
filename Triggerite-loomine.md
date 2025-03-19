@@ -33,6 +33,13 @@
 > ### ![image](https://github.com/user-attachments/assets/ca8a6287-5617-44b5-8283-ebff96fcfe2f)
 * ## Обновляем данные 
 > ### ![image](https://github.com/user-attachments/assets/2dbb3f5d-abac-45e6-b188-7d04f5694230)
+* ## Результаты
+> ### ![image](https://github.com/user-attachments/assets/e65d98df-77c8-4b13-9d37-3ca16b794e7a)
+* ## Удаяем данные
+> ### ![image](https://github.com/user-attachments/assets/8c33375e-5533-4651-861a-0de39b5d1552)
+> ### ![image](https://github.com/user-attachments/assets/b18fec76-f8c2-4f52-9bf7-4d81f79298ce)
+
+
 
 
 
