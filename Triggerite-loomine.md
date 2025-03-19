@@ -38,6 +38,9 @@
 * ## Удаяем данные
 > ### ![image](https://github.com/user-attachments/assets/8c33375e-5533-4651-861a-0de39b5d1552)
 > ### ![image](https://github.com/user-attachments/assets/b18fec76-f8c2-4f52-9bf7-4d81f79298ce)
+* ## Проверка всех тригеров которые вообще имеются
+> ### ![image](https://github.com/user-attachments/assets/84fd5233-8e71-4da8-890d-1585c3cc197a)
+
 
 
 
