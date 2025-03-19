@@ -21,14 +21,19 @@
 > ### ![image](https://github.com/user-attachments/assets/eef2ef93-058e-40c4-b0bc-e0f3c9a08c53)
 
 * ## Обнавляем данные удаляя предыдущее
-> ###
+> ### ![image](https://github.com/user-attachments/assets/858aa426-3cc5-4da3-8ff7-6849cc44c2b1)
+
 
 
 
 # XAMPP
-
+* ## Делаем таблицу и бд. Создаём сам триггер и проверяем его в действии
 > ### ![image](https://github.com/user-attachments/assets/d07e903b-4da1-45e5-af24-7fa5d8eaa3b0)
+* ## Делаем триггер для добавления данных
 > ### ![image](https://github.com/user-attachments/assets/ca8a6287-5617-44b5-8283-ebff96fcfe2f)
+* ## Обновляем данные 
+> ### ![image](https://github.com/user-attachments/assets/2dbb3f5d-abac-45e6-b188-7d04f5694230)
+
 
 
 
