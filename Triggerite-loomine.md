@@ -17,6 +17,13 @@
 * ## Результат
 > ### ![image](https://github.com/user-attachments/assets/9f8dc70e-8779-4bfe-bdce-aa15e1e7b7a9)
 
+* ## Cоздаём новый триггер "Delete"
+> ### ![image](https://github.com/user-attachments/assets/eef2ef93-058e-40c4-b0bc-e0f3c9a08c53)
+
+* ## Обнавляем данные удаляя предыдущее
+> ###
+
+
 
 
 
