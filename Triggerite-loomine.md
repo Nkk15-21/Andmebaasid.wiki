@@ -1,4 +1,4 @@
-# БД
+# SQL
 * ## Делаем таблицу и бд
 > ### ![image](https://github.com/user-attachments/assets/156da63b-4a09-4b52-8e15-cddd55e4e70c)
 * ## Создаём сам триггер и проверяем его в действии
@@ -24,6 +24,11 @@
 > ###
 
 
+
+# XAMPP
+
+> ### ![image](https://github.com/user-attachments/assets/d07e903b-4da1-45e5-af24-7fa5d8eaa3b0)
+> ### ![image](https://github.com/user-attachments/assets/ca8a6287-5617-44b5-8283-ebff96fcfe2f)
 
 
 
