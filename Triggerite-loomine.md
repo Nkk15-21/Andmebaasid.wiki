@@ -10,6 +10,13 @@
 > ### ![image](https://github.com/user-attachments/assets/82b133e6-ffb3-4976-81b0-4d3439c77cd9)
 * ## Делаем проверку работоспособности
 > ### ![image](https://github.com/user-attachments/assets/87cb8b21-15bd-4a3a-8a79-145858a0f5b1)
+* ## Добавляем новый столбец для таблицы "logi"
+> ### ![image](https://github.com/user-attachments/assets/17ef06fb-d2d6-449d-92c9-572702ee6294)
+* ## Теперь добавляем к триггеру "kasutaja"
+> ### ![image](https://github.com/user-attachments/assets/0ae85dab-8893-4aa3-acf9-36247f3b9f8b)
+* ## Результат
+> ### ![image](https://github.com/user-attachments/assets/9f8dc70e-8779-4bfe-bdce-aa15e1e7b7a9)
+
 
 
 
